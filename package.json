@@ -1,0 +1,1 @@
+{"name":"starwave-music","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"node server.js","export":"node scripts/export.js","start":"node server.js"},"engines":{"node":">=20"}}
